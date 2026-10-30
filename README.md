@@ -11,33 +11,40 @@
 <a href="https://www.instagram.com/omi.builds"><img src="https://img.shields.io/badge/@omi.builds-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 <img src="https://img.shields.io/badge/📍_Pune,_India-374151?style=for-the-badge" alt="Pune, India">
 
+**[Quick scan](#01--quick-scan)** ·
+**[Building now](#02--what-im-building)** ·
+**[Shipped](#03--more-things-ive-shipped)** ·
+**[How I build with AI](#04--how-i-build-with-ai)** ·
+**[Experience](#05--experience)** ·
+**[Let's talk](#lets-talk)**
+
 </div>
 
 ---
 
-### ⚡ Quick scan
+## 01 · Quick scan
 
 *For investors, founders and hiring managers who have 30 seconds.*
 
 | Signal | Proof |
 |---|---|
-| 🧾 **Building now** | **EZZ BILL**, the digital layer for bills: Gmail, UPI SMS and NFC table-tap capture, plus Money Leaks and Subscription radar. 700+ commits. **Raising pre-seed.** |
-| 🏥 **Shipped at scale** | PM at **Bajaj Finserv Health** (Jan 2023 – Dec 2025). 3× claim reimbursements, **20K+ cases/month automated**, **₹1.4 Cr/year saved**, claims 65K → 95K/month in 6 months |
-| 🛍️ **Sold, not just built** | **Jersey Drip**: 1,000+ orders, ₹40L+ revenue and 500+ customers since 2020 |
-| 👥 **Builds communities** | **Bijlee**, Pune: 477 people, 702 sign-ups, 18 events and 111 repeat attendees since March 2026 |
-| 📲 **Validates before scaling** | **Racked**, an NFC gym app on 10 tagged machines that de-risks EZZ BILL's tap-to-bill idea in the real world |
-| 🏆 **Recognised early** | Hult Prize regional finalist (Dhaka) · Hult Prize MAHE 1st runner-up · Manipal E-Summit Pitch Tank winner · NASA Ames Space Settlement finalist |
-| 🎓 **Trained for it** | ISB Executive Program in Product Management · B.Tech IT, Manipal Institute of Technology |
+| **Building now** | **EZZ BILL**, the digital layer for bills: Gmail, UPI SMS and NFC table-tap capture, plus Money Leaks and Subscription radar. 700+ commits. **Raising pre-seed.** |
+| **Shipped at scale** | PM at **Bajaj Finserv Health** (Jan 2023 – Dec 2025). 3× claim reimbursements, **20K+ cases/month automated**, **₹1.4 Cr/year saved**, claims 65K → 95K/month in 6 months |
+| **Sold, not just built** | **Jersey Drip**: 1,000+ orders, ₹40L+ revenue and 500+ customers since 2020 |
+| **Builds communities** | **Bijlee**, Pune: 477 people, 702 sign-ups, 18 events and 111 repeat attendees since March 2026 |
+| **Validates before scaling** | **Racked**, an NFC gym app on 10 tagged machines that de-risks EZZ BILL's tap-to-bill idea in the real world |
+| **Recognised early** | Hult Prize regional finalist (Dhaka) · Hult Prize MAHE 1st runner-up · Manipal E-Summit Pitch Tank winner · NASA Ames Space Settlement finalist |
+| **Trained for it** | ISB Executive Program in Product Management · B.Tech IT, Manipal Institute of Technology |
 
 ---
 
-## 🚀 What I'm building
+## 02 · What I'm building
 
 <table>
 <tr>
 <td width="58%" valign="top">
 
-### 🧾 [EZZ BILL](https://github.com/omkarpatilswork/ez-bill1)
+### [EZZ BILL](https://github.com/omkarpatilswork/ez-bill1)
 
 **UPI solved payments. EZZ BILL solves what happens after.** Your bills arrive on their own and get organised, then tell you where your money is leaking.
 
@@ -49,10 +56,10 @@
 
 | | |
 |---|---|
-| 📥 **Capture** | Gmail import (read-only) · UPI SMS parsing on Android · AI receipt scan · **NFC table-tap bills** (pilot) |
-| 🧠 **Insight** | Money Leaks against a personal ideal budget · Subscription radar · Smart Split with a friends ledger · warranties |
-| 💰 **Model** | Merchant SaaS at ₹499–999 per location per month · consumer premium at ₹49–99 per month · bill collection stays free |
-| 🛠️ **Stack** | React · Capacitor · Supabase (Postgres, RLS, Realtime, Edge Functions) · Gemini 2.5 Flash with a GPT-5-mini fallback |
+| **Capture** | Gmail import (read-only) · UPI SMS parsing on Android · AI receipt scan · **NFC table-tap bills** (pilot) |
+| **Insight** | Money Leaks against a personal ideal budget · Subscription radar · Smart Split with a friends ledger · warranties |
+| **Model** | Merchant SaaS at ₹499–999 per location per month · consumer premium at ₹49–99 per month · bill collection stays free |
+| **Stack** | React · Capacitor · Supabase (Postgres, RLS, Realtime, Edge Functions) · Gemini 2.5 Flash with a GPT-5-mini fallback |
 
 </td>
 <td width="42%" align="center" valign="top">
@@ -66,7 +73,7 @@
 <tr>
 <td width="58%" valign="top">
 
-### ⚡ [Bijlee](https://bijlee.run) × [Racked](https://github.com/omkarpatilswork/racked-app)
+### [Bijlee](https://bijlee.run) × [Racked](https://github.com/omkarpatilswork/racked-app)
 
 **Bijlee** is Pune's community for runners, founders and builders. **Racked by Bijlee** gamifies the gym: tap a machine's NFC tag to log a set, chase your best lift and climb a live leaderboard.
 
@@ -78,11 +85,11 @@
 
 | | |
 |---|---|
-| 🏃 **Community** | 702 sign-ups · 111 came back · biggest night: 102 people (Club 360 pool party × yoga) |
-| 🏋️ **HYROX Simulation** | Mini-HYROX at Club 360, Kharadi (13 Sep 2026) · 50 sign-ups |
-| 🤝 **Bijlee Founders** | Founder-matching community for people building startups |
-| 📲 **Racked** | 10 NFC-tagged machines · tamper-proof best lifts via one Postgres function · realtime leaderboard · gym TV mode · kudos feed |
-| 🛠️ **Stack** | Next.js 14 · Supabase (Auth, Postgres, Realtime, RLS) · Vercel |
+| **Community** | 702 sign-ups · 111 came back · biggest night: 102 people (Club 360 pool party × yoga) |
+| **HYROX Simulation** | Mini-HYROX at Club 360, Kharadi (13 Sep 2026) · 50 sign-ups |
+| **Bijlee Founders** | Founder-matching community for people building startups |
+| **Racked** | 10 NFC-tagged machines · tamper-proof best lifts via one Postgres function · realtime leaderboard · gym TV mode · kudos feed |
+| **Stack** | Next.js 14 · Supabase (Auth, Postgres, Realtime, RLS) · Vercel |
 
 </td>
 <td width="42%" align="center" valign="top">
@@ -94,7 +101,7 @@
 
 ---
 
-## 🧩 More things I've shipped
+## 03 · More things I've shipped
 
 | | Project | What it proves |
 |:--:|---|---|
@@ -103,24 +110,27 @@
 | <img src="assets/gl-home.webp" height="90"> | **[GoldLoop](https://github.com/omkarpatilswork/Gold-Loop)**<br><sub>Digital gold for first-time savers: SIPs, round-ups, gifting, Gold Quest</sub> | Fintech product thinking: trust, habit and a gifting growth loop |
 | <img src="assets/hs-xplore.webp" height="90"> | **[Health Saathi](https://github.com/omkarpatilswork/Health-Saathi-AI-Agent-v1)**<br><sub>LLM support agent for lab bookings ([v0](https://github.com/omkarpatilswork/v0-customer-support-chatbot) → v1)</sub> | Iterating an AI agent: grounding answers in booking data, and escalation |
 | <img src="assets/oj-mobile.webp" height="90"> | **[OJ Shredz](https://github.com/omkarpatilswork/OJ-DOES-FITNESS)**<br><sub>Conversion-first site for an online fitness coach</sub> | Direct-response funnels and anchored pricing (₹2,499 / ₹3,999 / ₹7,499) |
+| <img src="assets/eatsure-bogo.webp" height="90"> | **[EatSure Always-On BOGO](https://github.com/omkarpatilswork/Eatsure-Day-wise-BOGO-)** · [live](https://v0-es-bogo.vercel.app)<br><sub>Interview case study: a Buy 1 Get 1 journey with a cuisine for every day</sub> | Designing a full purchase journey for someone else's brand, with a working cart and the metrics I'd track |
+| <img src="assets/protein-fuel.webp" height="90"> | **[Protein Fuel](https://github.com/omkarpatilswork/v0-protein-fuel)** · [live](https://v0-protein-fuel.vercel.app)<br><sub>Food-truck concept for Pune's IT parks: protein-first wraps, shakes and waffles</sub> | Pitching an idea honestly: macros on every item, a live route and the questions a trial must answer |
+| <img src="assets/snaptask.webp" height="90"> | **[SnapTask](https://github.com/omkarpatilswork/Snap-Task)**<br><sub>Screenshots into tasks with Gemini vision: OCR, category, link</sub> | Turning a messy input into structured output with a vision model and a review step |
 | <img src="assets/ezzbill.jpg" height="90"> | **[ezzbill.com](https://github.com/omkarpatilswork/ezzbill-site)**<br><sub>Investor and marketing site for EZZ BILL</sub> | Telling the story: problem, NFC flow, business model, investor section |
 
 ---
 
-## 🧠 How I build with AI
+## 04 · How I build with AI
 
 | Pattern | Implementation | Lives in |
 |---|---|---|
-| 🔀 **Model routing** | Picks the model by input type (Gemini Flash for images and text, GPT-5-mini for PDFs) and falls back automatically | EZZ BILL receipt extraction |
-| 📌 **Grounded agents** | The LLM answers only from injected booking and provider context, and detects frustration so it can escalate to a human | Health Saathi v1 |
-| 🔒 **Server-side truth** | Best lifts, XP and levels are written by one atomic Postgres function, so clients can't fake a record | Racked `log_set` |
-| ⚡ **Realtime by default** | Supabase Realtime keeps leaderboards and the restaurant staff dashboard live across devices | Racked · EZZ BILL NFC |
-| ♻️ **Idempotent imports** | SHA-256 hashes, a processed-email log and sync locks, so a Gmail sync never duplicates a bill | EZZ BILL |
-| 🛡️ **Privacy by design** | Row Level Security on every table. NFC taps resolve to short-lived signed URLs, and the gym TV shows first names only | EZZ BILL · Racked |
+| **Model routing** | Picks the model by input type (Gemini Flash for images and text, GPT-5-mini for PDFs) and falls back automatically | EZZ BILL receipt extraction |
+| **Grounded agents** | The LLM answers only from injected booking and provider context, and detects frustration so it can escalate to a human | Health Saathi v1 |
+| **Server-side truth** | Best lifts, XP and levels are written by one atomic Postgres function, so clients can't fake a record | Racked `log_set` |
+| **Realtime by default** | Supabase Realtime keeps leaderboards and the restaurant staff dashboard live across devices | Racked · EZZ BILL NFC |
+| **Idempotent imports** | SHA-256 hashes, a processed-email log and sync locks, so a Gmail sync never duplicates a bill | EZZ BILL |
+| **Privacy by design** | Row Level Security on every table. NFC taps resolve to short-lived signed URLs, and the gym TV shows first names only | EZZ BILL · Racked |
 
 ---
 
-## 💼 Experience
+## 05 · Experience
 
 **Founder, EZZ BILL** · *2025 to now* · Pune<br>
 **Founder, Bijlee** · *2026 to now* · Pune
@@ -137,20 +147,20 @@
 **Marketing & BD Intern, EWar Games (now STAN)** · *Jul – Nov 2021*: influencer campaigns reaching 100K+ followers, and a YouTube campaign that lifted installs by 22%
 
 <details>
-<summary><b>📝 Product case studies</b></summary>
+<summary><b>Product case studies</b></summary>
 
 | Case study | The idea |
 |---|---|
-| [🚇 Rapido × Metro](https://drive.google.com/file/d/1en9oXpYz8kYTkZEE5Dg5E7n5DikGBHkZ/view?usp=sharing) | One fare for the whole trip, from home to metro to office: 3× rides per user, no discounts needed |
-| [▶️ YouTube Premium Mini](https://drive.google.com/file/d/1iN-Jf1gIHZ3DE9ISFUb4SUG5xlPHTjIn/view?usp=sharing) | ₹7 ad-free day passes for price-sensitive viewers |
-| [🚗 CARS24 Partners](https://drive.google.com/file/d/1mvGI18qmTnpLtFz6F28QLv7BVXaKMz98/view?usp=sharing) | Fixing the dealer app: crashes, bidding trust and onboarding |
-| [🧴 Foam-ball dispenser](https://drive.google.com/file/d/1WrPXRc9g1EcgKhtN3nKP6VQXGZSPUHPG/view?usp=sharing) | Water-soluble shampoo pods to replace plastic bottles. Won the E-Cell MIT Ideathon |
-| [🌌 Acropolis](https://drive.google.com/file/d/1ublI5u1xQ8rupHWlxKZ45Sd0Kxs-IUra/view?usp=sharing) | A modular space settlement. NASA Ames finalist |
+| [Rapido × Metro](https://drive.google.com/file/d/1en9oXpYz8kYTkZEE5Dg5E7n5DikGBHkZ/view?usp=sharing) | One fare for the whole trip, from home to metro to office: 3× rides per user, no discounts needed |
+| [YouTube Premium Mini](https://drive.google.com/file/d/1iN-Jf1gIHZ3DE9ISFUb4SUG5xlPHTjIn/view?usp=sharing) | ₹7 ad-free day passes for price-sensitive viewers |
+| [CARS24 Partners](https://drive.google.com/file/d/1mvGI18qmTnpLtFz6F28QLv7BVXaKMz98/view?usp=sharing) | Fixing the dealer app: crashes, bidding trust and onboarding |
+| [Foam-ball dispenser](https://drive.google.com/file/d/1WrPXRc9g1EcgKhtN3nKP6VQXGZSPUHPG/view?usp=sharing) | Water-soluble shampoo pods to replace plastic bottles. Won the E-Cell MIT Ideathon |
+| [Acropolis](https://drive.google.com/file/d/1ublI5u1xQ8rupHWlxKZ45Sd0Kxs-IUra/view?usp=sharing) | A modular space settlement. NASA Ames finalist |
 
 </details>
 
 <details>
-<summary><b>🏁 Earlier ventures</b></summary>
+<summary><b>Earlier ventures</b></summary>
 
 - **Jersey Drip** (2020 to now): sportswear brand with 1,000+ orders, ₹40L+ revenue and 500+ customers
 - **Specxy** (2022–23): refurbished eyewear, incubated by MIT E-Cell and MUTBI
@@ -160,7 +170,7 @@
 
 ---
 
-## 🛠️ Toolkit
+## 06 · Toolkit
 
 **Product & growth:** <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"> <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics"> <img src="https://img.shields.io/badge/AppsFlyer-0E9F6E?style=flat-square" alt="AppsFlyer"> <img src="https://img.shields.io/badge/MS_Clarity-0078D4?style=flat-square" alt="Clarity"> <img src="https://img.shields.io/badge/A%2FB_testing-6B7280?style=flat-square" alt="A/B testing">
 
@@ -172,7 +182,7 @@
 
 ---
 
-## 📈 Shipping activity
+## 07 · Shipping activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=omkarpatilswork&bg_color=0d1117&color=c9d1d9&line=f5b942&point=ffffff&area=true&area_color=3ddc84&hide_border=true&custom_title=Shipping%20activity" width="100%" alt="GitHub activity graph">
 
@@ -180,7 +190,7 @@
 
 <div align="center">
 
-### 🤝 Let's talk
+### Let's talk
 
 **Investors:** the EZZ BILL deck is at [ezzbill.com/#investors](https://ezzbill.com/#investors)<br>
 **Founders and builders in Pune:** come to a [Bijlee](https://bijlee.run) run<br>
