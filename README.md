@@ -2,7 +2,7 @@
 
 <img src="banner.svg" alt="Omkar Patil, founder of EZZ BILL, ex-PM at Bajaj Finserv Health" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=900&color=F5B942&center=true&vCenter=true&width=760&lines=Founder+of+EZZ+BILL%3A+the+digital+layer+for+bills;Ex-PM+at+Bajaj+Finserv+Health%3A+20K%2B+claims+a+month+automated;Bijlee%3A+477+people+and+18+events+in+Pune;5+ventures+since+2020.+Still+shipping." alt="Founder of EZZ BILL · Ex-PM at Bajaj Finserv Health · Bijlee · 5 ventures since 2020">
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=900&color=F5B942&center=true&vCenter=true&width=760&lines=Founder+of+EZZ+BILL%3A+the+digital+layer+for+bills;Ex-PM+at+Bajaj+Finserv+Health%3A+20K%2B+claims+a+month+automated;Bijlee%3A+477+people+and+18+events+in+Pune;Innings%3A+every+IPL+player%2C+ball+by+ball;5+ventures+since+2020.+Still+shipping." alt="Founder of EZZ BILL · Ex-PM at Bajaj Finserv Health · Bijlee · 5 ventures since 2020">
 
 <a href="https://www.omkarpatil.in"><img src="https://img.shields.io/badge/🌐_Portfolio-omkarpatil.in-111827?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://ezzbill.com"><img src="https://img.shields.io/badge/🧾_EZZ_BILL-ezzbill.com-15803D?style=for-the-badge" alt="EZZ BILL"></a>
@@ -13,6 +13,7 @@
 
 **[Quick scan](#01--quick-scan)** ·
 **[Building now](#02--what-im-building)** ·
+**[Innings](#innings)** ·
 **[Shipped](#03--more-things-ive-shipped)** ·
 **[How I build with AI](#04--how-i-build-with-ai)** ·
 **[Experience](#05--experience)** ·
@@ -28,11 +29,12 @@
 
 | Signal | Proof |
 |---|---|
-| **Building now** | **EZZ BILL**, the digital layer for bills: Gmail, UPI SMS and NFC table-tap capture, plus Money Leaks and Subscription radar. 700+ commits. **Raising pre-seed.** |
+| **Building now** | **EZZ BILL**, the digital layer for bills: Gmail, UPI SMS and NFC table-tap capture, plus Money Leaks and Subscription radar. Rebuilt in Nov 2026 on its own backend with a new design. 780+ commits. **Raising pre-seed.** |
 | **Shipped at scale** | PM at **Bajaj Finserv Health** (Jan 2023 – Dec 2025). 3× claim reimbursements, **20K+ cases/month automated**, **₹1.4 Cr/year saved**, claims 65K → 95K/month in 6 months |
-| **Sold, not just built** | **Jersey Drip**: 1,000+ orders, ₹40L+ revenue and 500+ customers since 2020 |
+| **Sold, not just built** | **Jersey Drip**: ₹12L+ in sales across 1,100+ orders from 700+ customers since 2020, now ~100 orders a month on mostly automated operations |
 | **Builds communities** | **Bijlee**, Pune: 477 people, 702 sign-ups, 18 events and 111 repeat attendees since March 2026 |
-| **Validates before scaling** | **Racked**, an NFC gym app on 10 tagged machines that de-risks EZZ BILL's tap-to-bill idea in the real world |
+| **Validates before scaling** | **Racked**, an NFC gym app live at Club 360, Pune since Dec 2026: 10 tagged machines, strength leaderboards and weekly prizes from partner brands. It de-risks EZZ BILL's tap-to-bill idea in the real world |
+| **Ships fast** | **Innings**, the Transfermarkt of the IPL: 964 player profiles, 19 auctions and every record counted ball by ball, 1,516 pages |
 | **Recognised early** | Hult Prize regional finalist (Dhaka) · Hult Prize MAHE 1st runner-up · Manipal E-Summit Pitch Tank winner · NASA Ames Space Settlement finalist |
 | **Trained for it** | ISB Executive Program in Product Management · B.Tech IT, Manipal Institute of Technology |
 
@@ -44,7 +46,7 @@
 <tr>
 <td width="58%" valign="top">
 
-### [EZZ BILL](https://github.com/omkarpatilswork/ez-bill1)
+### [EZZ BILL](https://github.com/omkarpatilswork/ezz-bill)
 
 **UPI solved payments. EZZ BILL solves what happens after.** Your bills arrive on their own and get organised, then tell you where your money is leaking.
 
@@ -52,19 +54,20 @@
 <a href="https://ezbill.live"><img src="https://img.shields.io/badge/App-ezbill.live-22C55E?style=for-the-badge" alt="ezbill.live"></a>
 <img src="https://img.shields.io/badge/Stage-Raising_pre--seed-F5B942?style=for-the-badge" alt="Raising pre-seed">
 
-> **What this proves:** I can take a 0→1 product from B2B idea (ExpenseDesk) to consumer pivot to a working app on web, Android and NFC.
+> **What this proves:** I can take a 0→1 product from B2B idea (ExpenseDesk) to consumer pivot to a working app on web, Android and NFC, and then rebuild it properly once it earns it.
 
 | | |
 |---|---|
 | **Capture** | Gmail import (read-only) · UPI SMS parsing on Android · AI receipt scan · **NFC table-tap bills** (pilot) |
 | **Insight** | Money Leaks against a personal ideal budget · Subscription radar · Smart Split with a friends ledger · warranties |
 | **Model** | Merchant SaaS at ₹499–999 per location per month · consumer premium at ₹49–99 per month · bill collection stays free |
-| **Stack** | React · Capacitor · Supabase (Postgres, RLS, Realtime, Edge Functions) · Gemini 2.5 Flash with a GPT-5-mini fallback |
+| **Nov 2026 rebuild** | Off the no-code platform onto its own Supabase project · new **Ink & Paper** design · bill reading that checks line items add up to the total |
+| **Stack** | React · Capacitor · Supabase (Postgres, RLS, Realtime, 13 Edge Functions) · Gemini Flash with a fallback chain |
 
 </td>
 <td width="42%" align="center" valign="top">
-<img src="assets/ezzbill.jpg" width="100%" alt="ezzbill.com"><br><br>
-<img src="assets/ezzbill-tap.webp" width="46%" alt="NFC tap-to-bill">&nbsp;<img src="assets/ezzbill-leaks.webp" width="46%" alt="Money Leaks">
+<img src="https://raw.githubusercontent.com/omkarpatilswork/ezz-bill/revamp/ui-and-accuracy/docs/screenshots/desktop-home.webp" width="100%" alt="EZZ BILL on desktop"><br><br>
+<img src="https://raw.githubusercontent.com/omkarpatilswork/ezz-bill/revamp/ui-and-accuracy/docs/screenshots/home.webp" width="46%" alt="EZZ BILL home">&nbsp;<img src="https://raw.githubusercontent.com/omkarpatilswork/ezz-bill/revamp/ui-and-accuracy/docs/screenshots/money-leaks.webp" width="46%" alt="Money Leaks">
 </td>
 </tr>
 </table>
@@ -77,7 +80,7 @@
 
 **Bijlee** is Pune's community for runners, founders and builders. **Racked by Bijlee** gamifies the gym: tap a machine's NFC tag to log a set, chase your best lift and climb a live leaderboard.
 
-<a href="https://racked-app-liard.vercel.app"><img src="https://img.shields.io/badge/Racked-Live-EF4444?style=for-the-badge" alt="Racked live"></a>
+<a href="https://www.racked.site"><img src="https://img.shields.io/badge/Racked-racked.site-EF4444?style=for-the-badge" alt="Racked live"></a>
 <img src="https://img.shields.io/badge/Bijlee-477_people-F97316?style=for-the-badge" alt="477 people">
 <img src="https://img.shields.io/badge/Events-18-F97316?style=for-the-badge" alt="18 events">
 
@@ -88,13 +91,41 @@
 | **Community** | 702 sign-ups · 111 came back · biggest night: 102 people (Club 360 pool party × yoga) |
 | **HYROX Simulation** | Mini-HYROX at Club 360, Kharadi (13 Sep 2026) · 50 sign-ups |
 | **Bijlee Founders** | Founder-matching community for people building startups |
-| **Racked** | 10 NFC-tagged machines · tamper-proof best lifts via one Postgres function · realtime leaderboard · gym TV mode · kudos feed |
+| **Racked** | Live since Dec 2026 · 10 machines with QR + NFC cards · strength score (kg ÷ body weight) with Men's and Women's boards · weekly prizes from partner brands · gym TV that recruits from the wall · social feed · 19 tested migrations |
 | **Stack** | Next.js 14 · Supabase (Auth, Postgres, Realtime, RLS) · Vercel |
 
 </td>
 <td width="42%" align="center" valign="top">
 <img src="assets/bijlee-home.webp" width="100%" alt="Bijlee"><br><br>
 <img src="assets/racked-machines.webp" width="46%" alt="Racked machines">&nbsp;<img src="assets/racked-ranks.webp" width="46%" alt="Racked leaderboard">
+</td>
+</tr>
+</table>
+
+<a id="innings"></a>
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### [Innings](https://github.com/omkarpatilswork/innings)
+
+**The Transfermarkt of the IPL.** Every player's price, market value and record, counted ball by ball from every match since 2008.
+
+<a href="https://innings.netlify.app"><img src="https://img.shields.io/badge/Live-innings.netlify.app-A8261C?style=for-the-badge" alt="innings.netlify.app"></a>
+<img src="https://img.shields.io/badge/Pages-1,516-1B1A17?style=for-the-badge" alt="1,516 pages">
+
+> **What this proves:** I can turn a fan's itch into a full product spec, and ship a data-heavy site where every number is checked against a second source.
+
+| | |
+|---|---|
+| **Inside** | 964 player profiles · market values · 19 auctions (₹3,829 Cr) and the 2027 auction preview · trades · 19 seasons · records and a Hall of Fame · 15 franchises |
+| **Data** | Cricsheet ball-by-ball data for 1,242 matches, built with Python scripts and cross-checked against ESPNcricinfo |
+| **Design** | "Scorebook": warm paper, ink and one ball-red accent; players shown as numbered kit-colour jerseys, no photos |
+| **Stack** | Astro static site · Python data pipeline · Netlify |
+
+</td>
+<td width="42%" align="center" valign="middle">
+<a href="https://innings.netlify.app"><img src="assets/innings.svg" width="100%" alt="Innings"></a>
 </td>
 </tr>
 </table>
@@ -113,6 +144,7 @@
 | <img src="assets/eatsure-bogo.webp" height="90"> | **[EatSure Always-On BOGO](https://github.com/omkarpatilswork/Eatsure-Day-wise-BOGO-)** · [live](https://v0-es-bogo.vercel.app)<br><sub>Interview case study: a Buy 1 Get 1 journey with a cuisine for every day</sub> | Designing a full purchase journey for someone else's brand, with a working cart and the metrics I'd track |
 | <img src="assets/protein-fuel.webp" height="90"> | **[Protein Fuel](https://github.com/omkarpatilswork/v0-protein-fuel)** · [live](https://v0-protein-fuel.vercel.app)<br><sub>Food-truck concept for Pune's IT parks: protein-first wraps, shakes and waffles</sub> | Pitching an idea honestly: macros on every item, a live route and the questions a trial must answer |
 | <img src="assets/snaptask.webp" height="90"> | **[SnapTask](https://github.com/omkarpatilswork/Snap-Task)**<br><sub>Screenshots into tasks with Gemini vision: OCR, category, link</sub> | Turning a messy input into structured output with a vision model and a review step |
+| <img src="assets/ezzbill-leaks.webp" height="90"> | **[EZZ BILL v1](https://github.com/omkarpatilswork/ez-bill1)** · [live](https://ezbill.live)<br><sub>The original EZZ BILL, built with Lovable (2025–2026): 730+ commits before the rebuild</sub> | Shipping first and learning from real users, then knowing when to rebuild properly |
 | <img src="assets/ezzbill.jpg" height="90"> | **[ezzbill.com](https://github.com/omkarpatilswork/ezzbill-site)**<br><sub>Investor and marketing site for EZZ BILL</sub> | Telling the story: problem, NFC flow, business model, investor section |
 
 ---
@@ -121,9 +153,11 @@
 
 | Pattern | Implementation | Lives in |
 |---|---|---|
-| **Model routing** | Picks the model by input type (Gemini Flash for images and text, GPT-5-mini for PDFs) and falls back automatically | EZZ BILL receipt extraction |
+| **Model routing** | One AI module for all 13 functions: Gemini Flash by default, with a fallback chain when a model is busy or retired | EZZ BILL |
+| **Checked extraction** | Bill reading returns a fixed format; the app checks the line items add up to the total and prefers an empty field to a guessed one | EZZ BILL rebuild |
+| **Data you can verify** | Stats computed from raw ball-by-ball data, then cross-checked against a second source before shipping | Innings |
 | **Grounded agents** | The LLM answers only from injected booking and provider context, and detects frustration so it can escalate to a human | Health Saathi v1 |
-| **Server-side truth** | Best lifts, XP and levels are written by one atomic Postgres function, so clients can't fake a record | Racked `log_set` |
+| **Server-side truth** | Best lifts are written by one atomic Postgres function, and the database refuses impossible weights, so clients can't fake a record | Racked `log_set` |
 | **Realtime by default** | Supabase Realtime keeps leaderboards and the restaurant staff dashboard live across devices | Racked · EZZ BILL NFC |
 | **Idempotent imports** | SHA-256 hashes, a processed-email log and sync locks, so a Gmail sync never duplicates a bill | EZZ BILL |
 | **Privacy by design** | Row Level Security on every table. NFC taps resolve to short-lived signed URLs, and the gym TV shows first names only | EZZ BILL · Racked |
@@ -162,7 +196,7 @@
 <details>
 <summary><b>Earlier ventures</b></summary>
 
-- **Jersey Drip** (2020 to now): sportswear brand with 1,000+ orders, ₹40L+ revenue and 500+ customers
+- **Jersey Drip** (2020 to now): sports-apparel brand with ₹12L+ in sales, 1,100+ orders and 700+ customers ([jerseydrip.shop](https://jerseydrip.shop))
 - **Specxy** (2022–23): refurbished eyewear, incubated by MIT E-Cell and MUTBI
 - **Virtual IPL Auctions** (2021–22): an IPL auction game with 1K+ followers and 50+ events
 
@@ -174,7 +208,7 @@
 
 **Product & growth:** <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"> <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics"> <img src="https://img.shields.io/badge/AppsFlyer-0E9F6E?style=flat-square" alt="AppsFlyer"> <img src="https://img.shields.io/badge/MS_Clarity-0078D4?style=flat-square" alt="Clarity"> <img src="https://img.shields.io/badge/A%2FB_testing-6B7280?style=flat-square" alt="A/B testing">
 
-**Build:** <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"> <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP">
+**Build:** <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"> <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP"> <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 
 **AI:** <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/GPT--5--mini-412991?style=flat-square&logo=openai&logoColor=white" alt="GPT-5-mini"> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"> <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square" alt="Cursor"> <img src="https://img.shields.io/badge/Lovable-FF5A5F?style=flat-square" alt="Lovable"> <img src="https://img.shields.io/badge/v0-000000?style=flat-square&logo=vercel&logoColor=white" alt="v0">
 
