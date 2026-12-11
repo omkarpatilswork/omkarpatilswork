@@ -34,7 +34,7 @@
 | **Sold, not just built** | **Jersey Drip**: ₹12L+ in sales across 1,100+ orders from 700+ customers since 2020, now ~100 orders a month on mostly automated operations |
 | **Builds communities** | **Bijlee**, Pune: 477 people, 702 sign-ups, 18 events and 111 repeat attendees since March 2026 |
 | **Validates before scaling** | **Racked**, an NFC gym app live at Club 360, Pune since Dec 2026: 10 tagged machines, strength leaderboards and weekly prizes from partner brands. It de-risks EZZ BILL's tap-to-bill idea in the real world |
-| **Ships fast** | **Innings**, the Transfermarkt of the IPL: 964 player profiles, 19 auctions and every record counted ball by ball, 1,516 pages |
+| **Ships fast** | **Innings**, the Transfermarkt of the IPL: 958 player profiles, every record counted ball by ball, and a Squad Builder where fans spend their team's real 2027 auction purse |
 | **Recognised early** | Hult Prize regional finalist (Dhaka) · Hult Prize MAHE 1st runner-up · Manipal E-Summit Pitch Tank winner · NASA Ames Space Settlement finalist |
 | **Trained for it** | ISB Executive Program in Product Management · B.Tech IT, Manipal Institute of Technology |
 
@@ -107,25 +107,26 @@
 <tr>
 <td width="58%" valign="top">
 
-### [Innings](https://github.com/omkarpatilswork/innings)
+### [Innings](https://innings.site)
 
 **The Transfermarkt of the IPL.** Every player's price, market value and record, counted ball by ball from every match since 2008.
 
-<a href="https://innings.netlify.app"><img src="https://img.shields.io/badge/Live-innings.netlify.app-A8261C?style=for-the-badge" alt="innings.netlify.app"></a>
-<img src="https://img.shields.io/badge/Pages-1,516-1B1A17?style=for-the-badge" alt="1,516 pages">
+<a href="https://innings.site"><img src="https://img.shields.io/badge/Live-innings.site-A8261C?style=for-the-badge" alt="innings.site"></a>
+<a href="https://innings.site/squad-builder/"><img src="https://img.shields.io/badge/New-Squad_Builder-1B1A17?style=for-the-badge" alt="New: Squad Builder"></a>
 
-> **What this proves:** I can turn a fan's itch into a full product spec, and ship a data-heavy site where every number is checked against a second source.
+> **What this proves:** I can turn a fan's itch into a full product spec, ship a data-heavy site where every number is checked against a second source, and then give fans something to make and share, not just read.
 
 | | |
 |---|---|
-| **Inside** | 964 player profiles · market values · 19 auctions (₹3,829 Cr) and the 2027 auction preview · trades · 19 seasons · records and a Hall of Fame · 15 franchises |
+| **Inside** | 958 player profiles · market values · 19 auctions (₹3,829 Cr) and the 282-player 2027 auction list · trades · 19 seasons · records and a Hall of Fame · 15 franchises |
+| **Squad Builder** | Pick a team, spend its real purse at each player's expected auction price, pick a Playing XI and impact subs, share it to Instagram, X or WhatsApp, or post it to the **Squad Wall** for fans to like and argue over |
 | **Data** | Cricsheet ball-by-ball data for 1,242 matches, built with Python scripts and cross-checked against ESPNcricinfo |
 | **Design** | "Scorebook": warm paper, ink and one ball-red accent; players shown as numbered kit-colour jerseys, no photos |
-| **Stack** | Astro static site · Python data pipeline · Netlify |
+| **Stack** | Astro on Vercel (functions draw each shared squad's preview card) · Supabase for the Squad Wall · Python data pipeline |
 
 </td>
 <td width="42%" align="center" valign="middle">
-<a href="https://innings.netlify.app"><img src="assets/innings.svg" width="100%" alt="Innings"></a>
+<a href="https://innings.site"><img src="assets/innings.svg" width="100%" alt="Innings"></a>
 </td>
 </tr>
 </table>
