@@ -5,8 +5,8 @@
     <line x1="60" y1="300" x2="1140" y2="300"/>
   </g>
   <g font-family="'Schibsted Grotesk', 'Segoe UI', Helvetica, Arial, sans-serif" fill="#1B1A17">
-    <text x="60" y="60" font-size="15" letter-spacing="3" fill="#6B655A">THE SCOREBOOK · IPL 2008–2026</text>
-    <text x="1140" y="60" font-size="15" letter-spacing="3" fill="#A8261C" text-anchor="end">INNINGS.NETLIFY.APP</text>
+    <text x="60" y="60" font-size="15" letter-spacing="3" fill="#6B655A">THE SCOREBOOK · IPL 2008–2027</text>
+    <text x="1140" y="60" font-size="15" letter-spacing="3" fill="#A8261C" text-anchor="end">INNINGS.SITE</text>
   </g>
   <g font-family="'Newsreader', Georgia, 'Times New Roman', serif" fill="#1B1A17">
     <text x="56" y="190" font-size="104" font-weight="600">Innings<tspan fill="#A8261C">.</tspan></text>
@@ -25,8 +25,8 @@
   <g font-family="'Schibsted Grotesk', 'Segoe UI', Helvetica, Arial, sans-serif">
     <g transform="translate(60,340)"><text font-size="34" font-weight="700" fill="#1B1A17">19</text><text y="30" font-size="15" fill="#6B655A">seasons</text></g>
     <g transform="translate(250,340)"><text font-size="34" font-weight="700" fill="#1B1A17">1,242</text><text y="30" font-size="15" fill="#6B655A">matches, ball by ball</text></g>
-    <g transform="translate(500,340)"><text font-size="34" font-weight="700" fill="#1B1A17">964</text><text y="30" font-size="15" fill="#6B655A">player profiles</text></g>
+    <g transform="translate(500,340)"><text font-size="34" font-weight="700" fill="#1B1A17">958</text><text y="30" font-size="15" fill="#6B655A">player profiles</text></g>
     <g transform="translate(700,340)"><text font-size="34" font-weight="700" fill="#1B1A17">₹3,829 Cr</text><text y="30" font-size="15" fill="#6B655A">spent at 19 auctions</text></g>
-    <g transform="translate(960,340)"><text font-size="34" font-weight="700" fill="#A8261C">1,516</text><text y="30" font-size="15" fill="#6B655A">static pages</text></g>
+    <g transform="translate(960,340)"><text font-size="34" font-weight="700" fill="#A8261C">282</text><text y="30" font-size="15" fill="#6B655A">players on the 2027 list</text></g>
   </g>
 </svg>
