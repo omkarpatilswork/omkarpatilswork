@@ -1,152 +1,187 @@
 <div align="center">
 
-<img src="banner.svg" alt="Omkar Patil, founder of EZZ BILL, ex-PM at Bajaj Finserv Health" width="100%">
+<img src="banner.svg" alt="Omkar Patil, founder and product manager in Pune. Bijlee Run Club, Racked, Innings, Jersey Drip and EZZ BILL." width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=900&color=F5B942&center=true&vCenter=true&width=760&lines=Founder+of+EZZ+BILL%3A+the+digital+layer+for+bills;Ex-PM+at+Bajaj+Finserv+Health%3A+20K%2B+claims+a+month+automated;Bijlee%3A+477+people+and+18+events+in+Pune;Innings%3A+every+IPL+player%2C+ball+by+ball;5+ventures+since+2020.+Still+shipping." alt="Founder of EZZ BILL · Ex-PM at Bajaj Finserv Health · Bijlee · 5 ventures since 2020">
+<br>
 
-<a href="https://www.omkarpatil.in"><img src="https://img.shields.io/badge/🌐_Portfolio-omkarpatil.in-111827?style=for-the-badge" alt="Portfolio"></a>
-<a href="https://ezzbill.com"><img src="https://img.shields.io/badge/🧾_EZZ_BILL-ezzbill.com-15803D?style=for-the-badge" alt="EZZ BILL"></a>
+<a href="https://www.omkarpatil.in"><img src="https://img.shields.io/badge/portfolio-omkarpatil.in-14140F?style=for-the-badge" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/omkar-patil-757ab3194/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:omkarpatilswork@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://www.instagram.com/omi.builds"><img src="https://img.shields.io/badge/@omi.builds-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<img src="https://img.shields.io/badge/📍_Pune,_India-374151?style=for-the-badge" alt="Pune, India">
+<a href="mailto:omkarpatilswork@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-**[Quick scan](#01--quick-scan)** ·
-**[Building now](#02--what-im-building)** ·
-**[Innings](#innings)** ·
-**[Shipped](#03--more-things-ive-shipped)** ·
+**[What I'm building](#01--what-im-building)** ·
+**[In 30 seconds](#02--in-30-seconds)** ·
+**[More work](#03--more-things-ive-shipped)** ·
 **[How I build with AI](#04--how-i-build-with-ai)** ·
 **[Experience](#05--experience)** ·
-**[Let's talk](#lets-talk)**
+**[Say hi](#say-hi)**
 
 </div>
 
 ---
 
-## 01 · Quick scan
+## 01 · What I'm building
 
-*For investors, founders and hiring managers who have 30 seconds.*
+Five things, all live, all important to me. Tap any of them.
 
-| Signal | Proof |
-|---|---|
-| **Building now** | **EZZ BILL**, the digital layer for bills: Gmail, UPI SMS and NFC table-tap capture, plus Money Leaks and Subscription radar. Rebuilt in Nov 2026 on its own backend with a new design. 780+ commits. **Raising pre-seed.** |
-| **Shipped at scale** | PM at **Bajaj Finserv Health** (Jan 2023 – Dec 2025). 3× claim reimbursements, **20K+ cases/month automated**, **₹1.4 Cr/year saved**, claims 65K → 95K/month in 6 months |
-| **Sold, not just built** | **Jersey Drip**: ₹12L+ in sales across 1,100+ orders from 700+ customers since 2020, now ~100 orders a month on mostly automated operations |
-| **Builds communities** | **Bijlee**, Pune: 477 people, 702 sign-ups, 18 events and 111 repeat attendees since March 2026 |
-| **Validates before scaling** | **Racked**, an NFC gym app live at Club 360, Pune since Dec 2026: 10 tagged machines, strength leaderboards and weekly prizes from partner brands. It de-risks EZZ BILL's tap-to-bill idea in the real world |
-| **Ships fast** | **Innings**, the Transfermarkt of the IPL: 958 player profiles, every record counted ball by ball, and a Squad Builder where fans spend their team's real 2027 auction purse |
-| **Recognised early** | Hult Prize regional finalist (Dhaka) · Hult Prize MAHE 1st runner-up · Manipal E-Summit Pitch Tank winner · NASA Ames Space Settlement finalist |
-| **Trained for it** | ISB Executive Program in Product Management · B.Tech IT, Manipal Institute of Technology |
+<div align="center">
 
----
+<a href="https://www.bijlee.run"><img src="assets/tile-bijlee.svg" width="19%" alt="Bijlee Run Club: bijlee.run"></a>
+<a href="https://www.racked.site"><img src="assets/tile-racked.svg" width="19%" alt="Racked: racked.site"></a>
+<a href="https://innings.site"><img src="assets/tile-innings.svg" width="19%" alt="Innings: innings.site"></a>
+<a href="https://jerseydrip.shop"><img src="assets/tile-jersey-drip.svg" width="19%" alt="Jersey Drip: jerseydrip.shop"></a>
+<a href="https://ezzbill.com"><img src="assets/tile-ezz-bill.svg" width="19%" alt="EZZ BILL: ezzbill.com"></a>
 
-## 02 · What I'm building
+</div>
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="46%" valign="middle"><a href="https://www.bijlee.run"><img src="assets/card-bijlee.svg" width="100%" alt="Bijlee Run Club on desktop and phone"></a></td>
+<td width="54%" valign="top">
 
-### [EZZ BILL](https://github.com/omkarpatilswork/ezz-bill)
+### [Bijlee Run Club](https://www.bijlee.run)
 
-**UPI solved payments. EZZ BILL solves what happens after.** Your bills arrive on their own and get organised, then tell you where your money is leaking.
+<sub>Community · since March 2026</sub>
 
-<a href="https://ezzbill.com"><img src="https://img.shields.io/badge/Site-ezzbill.com-15803D?style=for-the-badge" alt="ezzbill.com"></a>
-<a href="https://ezbill.live"><img src="https://img.shields.io/badge/App-ezbill.live-22C55E?style=for-the-badge" alt="ezbill.live"></a>
-<img src="https://img.shields.io/badge/Stage-Raising_pre--seed-F5B942?style=for-the-badge" alt="Raising pre-seed">
+Pune's running crew: weekly sessions, open paces, coffee after. It has grown into HYROX, a founders' circle and tools our own members build.
 
-> **What this proves:** I can take a 0→1 product from B2B idea (ExpenseDesk) to consumer pivot to a working app on web, Android and NFC, and then rebuild it properly once it earns it.
+- **Crew:** 475+ people signed up, 700+ event registrations
+- **Events:** 26 so far at 10 venues: track runs, box cricket, run and rave, a relay, MMA
+- **Biggest build:** HYROX Simulation at Club 360: 50 athletes signed up, 12 stations
+- **Building now:** One new website for all of it
 
-| | |
-|---|---|
-| **Capture** | Gmail import (read-only) · UPI SMS parsing on Android · AI receipt scan · **NFC table-tap bills** (pilot) |
-| **Insight** | Money Leaks against a personal ideal budget · Subscription radar · Smart Split with a friends ledger · warranties |
-| **Model** | Merchant SaaS at ₹499–999 per location per month · consumer premium at ₹49–99 per month · bill collection stays free |
-| **Nov 2026 rebuild** | Off the no-code platform onto its own Supabase project · new **Ink & Paper** design · bill reading that checks line items add up to the total |
-| **Stack** | React · Capacitor · Supabase (Postgres, RLS, Realtime, 13 Edge Functions) · Gemini Flash with a fallback chain |
+*What it shows: I can bring people together, and get them to come back.*
 
-</td>
-<td width="42%" align="center" valign="top">
-<img src="https://raw.githubusercontent.com/omkarpatilswork/ezz-bill/revamp/ui-and-accuracy/docs/screenshots/desktop-home.webp" width="100%" alt="EZZ BILL on desktop"><br><br>
-<img src="https://raw.githubusercontent.com/omkarpatilswork/ezz-bill/revamp/ui-and-accuracy/docs/screenshots/home.webp" width="46%" alt="EZZ BILL home">&nbsp;<img src="https://raw.githubusercontent.com/omkarpatilswork/ezz-bill/revamp/ui-and-accuracy/docs/screenshots/money-leaks.webp" width="46%" alt="Money Leaks">
+**[bijlee.run](https://www.bijlee.run)** · [Instagram](https://www.instagram.com/bijlee.run/)
+
 </td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="46%" valign="middle"><a href="https://www.racked.site"><img src="assets/card-racked.svg" width="100%" alt="Racked on desktop and phone"></a></td>
+<td width="54%" valign="top">
 
-### [Bijlee](https://bijlee.run) × [Racked](https://github.com/omkarpatilswork/racked-app)
+### [Racked](https://www.racked.site)
 
-**Bijlee** is Pune's community for runners, founders and builders. **Racked by Bijlee** gamifies the gym: tap a machine's NFC tag to log a set, chase your best lift and climb a live leaderboard.
+<sub>Gym app · live since December 2026</sub>
 
-<a href="https://www.racked.site"><img src="https://img.shields.io/badge/Racked-racked.site-EF4444?style=for-the-badge" alt="Racked live"></a>
-<img src="https://img.shields.io/badge/Bijlee-477_people-F97316?style=for-the-badge" alt="477 people">
-<img src="https://img.shields.io/badge/Events-18-F97316?style=for-the-badge" alt="18 events">
+A leaderboard on every gym machine. Tap or scan the card, log your set, and your name goes up on the gym's TV. Top lifters win prizes every week.
 
-> **What this proves:** I build distribution as well as product. And I test risky ideas, like NFC tap-in, cheaply in the real world before betting the company on them.
+- **Live at:** Club 360, Pune, on 10 machines
+- **Fair:** Score is weight lifted against body weight, with men's and women's boards
+- **For partners:** Weekly prizes, brand challenges, and ads on the gym TV
+- **Built with:** Next.js, Supabase, NFC and QR. 21 database migrations
 
-| | |
-|---|---|
-| **Community** | 702 sign-ups · 111 came back · biggest night: 102 people (Club 360 pool party × yoga) |
-| **HYROX Simulation** | Mini-HYROX at Club 360, Kharadi (13 Sep 2026) · 50 sign-ups |
-| **Bijlee Founders** | Founder-matching community for people building startups |
-| **Racked** | Live since Dec 2026 · 10 machines with QR + NFC cards · strength score (kg ÷ body weight) with Men's and Women's boards · weekly prizes from partner brands · gym TV that recruits from the wall · social feed · 19 tested migrations |
-| **Stack** | Next.js 14 · Supabase (Auth, Postgres, Realtime, RLS) · Vercel |
+*What it shows: I can take software off the screen and into a real place.*
 
-</td>
-<td width="42%" align="center" valign="top">
-<img src="assets/bijlee-home.webp" width="100%" alt="Bijlee"><br><br>
-<img src="assets/racked-machines.webp" width="46%" alt="Racked machines">&nbsp;<img src="assets/racked-ranks.webp" width="46%" alt="Racked leaderboard">
+**[racked.site](https://www.racked.site)** · [Code](https://github.com/omkarpatilswork/racked-app)
+
 </td>
 </tr>
 </table>
 
-<a id="innings"></a>
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="46%" valign="middle"><a href="https://innings.site"><img src="assets/card-innings.svg" width="100%" alt="Innings on desktop and phone"></a></td>
+<td width="54%" valign="top">
 
 ### [Innings](https://innings.site)
 
-**The Transfermarkt of the IPL.** Every player's price, market value and record, counted ball by ball from every match since 2008.
+<sub>IPL data · live since December 2026</sub>
 
-<a href="https://innings.site"><img src="https://img.shields.io/badge/Live-innings.site-A8261C?style=for-the-badge" alt="innings.site"></a>
-<a href="https://innings.site/squad-builder/"><img src="https://img.shields.io/badge/New-Squad_Builder-1B1A17?style=for-the-badge" alt="New: Squad Builder"></a>
+The Transfermarkt of the IPL. Every player, team, match and auction since 2008, with a market value for each active player and a rating for every match.
 
-> **What this proves:** I can turn a fan's itch into a full product spec, ship a data-heavy site where every number is checked against a second source, and then give fans something to make and share, not just read.
+- **Inside:** 994 players, 1,242 matches, 20 auctions, 19 seasons
+- **Auction day:** Ran the 2027 auction live, bid by bid. 12,000+ viewers in the first 24 hours
+- **Replay:** All 902 bids, watchable again
+- **Built with:** Astro, Python, Express, Supabase. Match data from Cricsheet
 
-| | |
-|---|---|
-| **Inside** | 958 player profiles · market values · 19 auctions (₹3,829 Cr) and the 282-player 2027 auction list · trades · 19 seasons · records and a Hall of Fame · 15 franchises |
-| **Squad Builder** | Pick a team, spend its real purse at each player's expected auction price, pick a Playing XI and impact subs, share it to Instagram, X or WhatsApp, or post it to the **Squad Wall** for fans to like and argue over |
-| **Data** | Cricsheet ball-by-ball data for 1,242 matches, built with Python scripts and cross-checked against ESPNcricinfo |
-| **Design** | "Scorebook": warm paper, ink and one ball-red accent; players shown as numbered kit-colour jerseys, no photos |
-| **Stack** | Astro on Vercel (functions draw each shared squad's preview card) · Supabase for the Squad Wall · Python data pipeline |
+*What it shows: I can make a data-heavy product that fans enjoy using.*
 
-</td>
-<td width="42%" align="center" valign="middle">
-<a href="https://innings.site"><img src="assets/innings.svg" width="100%" alt="Innings"></a>
+**[innings.site](https://innings.site)** · [Replay the auction](https://innings.site/auctions/2027/)
+
 </td>
 </tr>
 </table>
+
+<table>
+<tr>
+<td width="46%" valign="middle"><a href="https://jerseydrip.shop"><img src="assets/card-jersey-drip.svg" width="100%" alt="Jersey Drip on desktop and phone"></a></td>
+<td width="54%" valign="top">
+
+### [Jersey Drip](https://jerseydrip.shop)
+
+<sub>Sports apparel · since 2020</sub>
+
+A jersey brand I started in college. Football, cricket, basketball and F1, shipped within a day, and now running mostly on its own.
+
+- **Sold:** ₹12L+ across 1,100+ orders
+- **Customers:** 700+, at about 100 orders a month
+- **Where:** Its own store, plus Swiggy Minis
+- **Tried offline:** A ₹2,000 "experience center": try it on, scan, buy online
+
+*What it shows: I can sell, source and ship, not only build.*
+
+**[jerseydrip.shop](https://jerseydrip.shop)** · [Case study](https://www.omkarpatil.in/#jersey-drip)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="46%" valign="middle"><a href="https://ezzbill.com"><img src="assets/card-ezz-bill.svg" width="100%" alt="EZZ BILL on desktop and phone"></a></td>
+<td width="54%" valign="top">
+
+### [EZZ BILL](https://ezzbill.com)
+
+<sub>Fintech · since 2025</sub>
+
+The digital layer for bills. They arrive from Gmail, a photo or a tap on the restaurant table, then show you where your money leaks.
+
+- **Capture:** Gmail import, AI receipt reading, NFC table-tap (pilot)
+- **Insight:** Money Leaks, subscription radar, item-by-item splits, warranties
+- **Stage:** Web app live, rebuilt November 2026. Raising pre-seed
+- **Built with:** React, Supabase, Gemini. 13 Edge Functions
+
+*What it shows: I can take an idea through a pivot and a full rebuild.*
+
+**[ezzbill.com](https://ezzbill.com)** · [App](https://ezbill.live) · [Code](https://github.com/omkarpatilswork/ezz-bill) · [First version](https://github.com/omkarpatilswork/ez-bill1) · [Site code](https://github.com/omkarpatilswork/ezzbill-site)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 02 · In 30 seconds
+
+| | |
+|---|---|
+| **Shipped at scale** | Product Manager at **Bajaj Finserv Health**. 3× claim reimbursements, 20K+ cases a month automated, ₹1.4 Cr a year saved |
+| **Sold, not just built** | ₹12L+ in jerseys, one order at a time, since college |
+| **Brings people together** | 26 events in nine months with Bijlee |
+| **Works in the real world** | NFC cards on gym machines, a leaderboard on the gym's wall, a bill that arrives with a tap |
+| **Recognised early** | Hult Prize regional finalist (Dhaka) · Manipal E-Summit Pitch Tank winner · NASA Ames Space Settlement finalist |
+| **Trained for it** | ISB Executive Program in Product Management · B.Tech IT, Manipal Institute of Technology |
 
 ---
 
 ## 03 · More things I've shipped
 
-| | Project | What it proves |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | What it proves |
 |:--:|---|---|
-| <img src="assets/specxy-site.webp" height="90"> | **[Specxy](https://github.com/omkarpatilswork/specxy)** · [live](https://specxy.netlify.app)<br><sub>Refurbished-eyewear startup (2022): bought old specs back at ₹100, resold at ₹500–600</sub> | Unit economics and pitching that won **Pitch Tank** and **Hult Prize MAHE runner-up**, and took us to the **Dhaka regional finals** |
-| <img src="assets/portfolio.jpg" height="90"> | **[omkarpatil.in](https://github.com/omkarpatilswork/Omi-Website)**<br><sub>Editorial portfolio with GSAP scrollytelling and case-study overlays</sub> | Taste. Five redesign iterations shipped in two days, each one kept and versioned |
-| <img src="assets/gl-home.webp" height="90"> | **[GoldLoop](https://github.com/omkarpatilswork/Gold-Loop)**<br><sub>Digital gold for first-time savers: SIPs, round-ups, gifting, Gold Quest</sub> | Fintech product thinking: trust, habit and a gifting growth loop |
-| <img src="assets/hs-xplore.webp" height="90"> | **[Health Saathi](https://github.com/omkarpatilswork/Health-Saathi-AI-Agent-v1)**<br><sub>LLM support agent for lab bookings ([v0](https://github.com/omkarpatilswork/v0-customer-support-chatbot) → v1)</sub> | Iterating an AI agent: grounding answers in booking data, and escalation |
-| <img src="assets/oj-mobile.webp" height="90"> | **[OJ Shredz](https://github.com/omkarpatilswork/OJ-DOES-FITNESS)**<br><sub>Conversion-first site for an online fitness coach</sub> | Direct-response funnels and anchored pricing (₹2,499 / ₹3,999 / ₹7,499) |
-| <img src="assets/eatsure-bogo.webp" height="90"> | **[EatSure Always-On BOGO](https://github.com/omkarpatilswork/Eatsure-Day-wise-BOGO-)** · [live](https://v0-es-bogo.vercel.app)<br><sub>Interview case study: a Buy 1 Get 1 journey with a cuisine for every day</sub> | Designing a full purchase journey for someone else's brand, with a working cart and the metrics I'd track |
-| <img src="assets/protein-fuel.webp" height="90"> | **[Protein Fuel](https://github.com/omkarpatilswork/v0-protein-fuel)** · [live](https://v0-protein-fuel.vercel.app)<br><sub>Food-truck concept for Pune's IT parks: protein-first wraps, shakes and waffles</sub> | Pitching an idea honestly: macros on every item, a live route and the questions a trial must answer |
-| <img src="assets/snaptask.webp" height="90"> | **[SnapTask](https://github.com/omkarpatilswork/Snap-Task)**<br><sub>Screenshots into tasks with Gemini vision: OCR, category, link</sub> | Turning a messy input into structured output with a vision model and a review step |
-| <img src="assets/ezzbill-leaks.webp" height="90"> | **[EZZ BILL v1](https://github.com/omkarpatilswork/ez-bill1)** · [live](https://ezbill.live)<br><sub>The original EZZ BILL, built with Lovable (2025–2026): 730+ commits before the rebuild</sub> | Shipping first and learning from real users, then knowing when to rebuild properly |
-| <img src="assets/ezzbill.jpg" height="90"> | **[ezzbill.com](https://github.com/omkarpatilswork/ezzbill-site)**<br><sub>Investor and marketing site for EZZ BILL</sub> | Telling the story: problem, NFC flow, business model, investor section |
+| <img src="assets/thumb-specxy-site.webp" width="132"> | **[Specxy](https://github.com/omkarpatilswork/specxy)** · [live](https://specxy.netlify.app)<br><sub>Refurbished-eyewear startup (2022): bought old specs back at ₹100, resold at ₹500–600</sub> | Unit economics and pitching that won **Pitch Tank** and **Hult Prize MAHE runner-up**, and took us to the **Dhaka regional finals** |
+| <img src="assets/thumb-portfolio.webp" width="132"> | **[omkarpatil.in](https://github.com/omkarpatilswork/Omi-Website)**<br><sub>Editorial portfolio with GSAP scrollytelling and case-study overlays</sub> | Taste. Five redesign iterations shipped in two days, each one kept and versioned |
+| <img src="assets/thumb-gl-home.webp" width="132"> | **[GoldLoop](https://github.com/omkarpatilswork/Gold-Loop)**<br><sub>Digital gold for first-time savers: SIPs, round-ups, gifting, Gold Quest</sub> | Fintech product thinking: trust, habit and a gifting growth loop |
+| <img src="assets/thumb-hs-xplore.webp" width="132"> | **[Health Saathi](https://github.com/omkarpatilswork/Health-Saathi-AI-Agent-v1)**<br><sub>LLM support agent for lab bookings ([v0](https://github.com/omkarpatilswork/v0-customer-support-chatbot) → v1)</sub> | Iterating an AI agent: grounding answers in booking data, and escalation |
+| <img src="assets/thumb-oj-mobile.webp" width="132"> | **[OJ Shredz](https://github.com/omkarpatilswork/OJ-DOES-FITNESS)**<br><sub>Conversion-first site for an online fitness coach</sub> | Direct-response funnels and anchored pricing (₹2,499 / ₹3,999 / ₹7,499) |
+| <img src="assets/thumb-eatsure-bogo.webp" width="132"> | **[EatSure Always-On BOGO](https://github.com/omkarpatilswork/Eatsure-Day-wise-BOGO-)** · [live](https://v0-es-bogo.vercel.app)<br><sub>Interview case study: a Buy 1 Get 1 journey with a cuisine for every day</sub> | Designing a full purchase journey for someone else's brand, with a working cart and the metrics I'd track |
+| <img src="assets/thumb-protein-fuel.webp" width="132"> | **[Protein Fuel](https://github.com/omkarpatilswork/v0-protein-fuel)** · [live](https://v0-protein-fuel.vercel.app)<br><sub>Food-truck concept for Pune's IT parks: protein-first wraps, shakes and waffles</sub> | Pitching an idea honestly: macros on every item, a live route and the questions a trial must answer |
+| <img src="assets/thumb-snaptask.webp" width="132"> | **SnapTask**<br><sub>Screenshots into tasks with Gemini vision: text, category, link</sub> | Turning a messy input into structured output with a vision model and a review step |
+| <img src="assets/thumb-laptop-bazar.webp" width="132"> | **[Laptop Bazar](https://github.com/omkarpatilswork/laptop-bazar-website)**<br><sub>Client website for an IT retailer with 15 stores across Maharashtra</sub> | Client work: store locator, open-now status and enquiries straight to WhatsApp, in one file |
 
 ---
 
@@ -156,7 +191,7 @@
 |---|---|---|
 | **Model routing** | One AI module for all 13 functions: Gemini Flash by default, with a fallback chain when a model is busy or retired | EZZ BILL |
 | **Checked extraction** | Bill reading returns a fixed format; the app checks the line items add up to the total and prefers an empty field to a guessed one | EZZ BILL rebuild |
-| **Data you can verify** | Stats computed from raw ball-by-ball data, then cross-checked against a second source before shipping | Innings |
+| **Data you can verify** | Stats counted from raw ball-by-ball data, then cross-checked against a second source before shipping | Innings |
 | **Grounded agents** | The LLM answers only from injected booking and provider context, and detects frustration so it can escalate to a human | Health Saathi v1 |
 | **Server-side truth** | Best lifts are written by one atomic Postgres function, and the database refuses impossible weights, so clients can't fake a record | Racked `log_set` |
 | **Realtime by default** | Supabase Realtime keeps leaderboards and the restaurant staff dashboard live across devices | Racked · EZZ BILL NFC |
@@ -167,8 +202,8 @@
 
 ## 05 · Experience
 
-**Founder, EZZ BILL** · *2025 to now* · Pune<br>
-**Founder, Bijlee** · *2026 to now* · Pune
+**Founder** · *2020 to now* · Pune<br>
+Bijlee Run Club · Racked · Innings · Jersey Drip · EZZ BILL
 
 **Product Manager, Bajaj Finserv Health** · *Jan 2023 – Dec 2025*
 - Youngest PM to own the health-claims journey end to end: **3× reimbursement growth** and **20K+ cases/month automated**
@@ -197,7 +232,6 @@
 <details>
 <summary><b>Earlier ventures</b></summary>
 
-- **Jersey Drip** (2020 to now): sports-apparel brand with ₹12L+ in sales, 1,100+ orders and 700+ customers ([jerseydrip.shop](https://jerseydrip.shop))
 - **Specxy** (2022–23): refurbished eyewear, incubated by MIT E-Cell and MUTBI
 - **Virtual IPL Auctions** (2021–22): an IPL auction game with 1K+ followers and 50+ events
 
@@ -213,22 +247,21 @@
 
 **AI:** <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/GPT--5--mini-412991?style=flat-square&logo=openai&logoColor=white" alt="GPT-5-mini"> <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"> <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square" alt="Cursor"> <img src="https://img.shields.io/badge/Lovable-FF5A5F?style=flat-square" alt="Lovable"> <img src="https://img.shields.io/badge/v0-000000?style=flat-square&logo=vercel&logoColor=white" alt="v0">
 
-**Ship:** <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify"> <img src="https://img.shields.io/badge/NFC-374151?style=flat-square" alt="NFC">
-
----
+**Ship:** <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify"> <img src="https://img.shields.io/badge/NFC-374151?style=flat-square" alt="NFC"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
 
 ---
 
 <div align="center">
 
-### Let's talk
+### Say hi
 
-**Investors:** the EZZ BILL deck is at [ezzbill.com/#investors](https://ezzbill.com/#investors)<br>
-**Founders and builders in Pune:** come to a [Bijlee](https://bijlee.run) run<br>
-**Everyone else:** [omkarpatilswork@gmail.com](mailto:omkarpatilswork@gmail.com)
+**Run with us:** [@bijlee.run](https://www.instagram.com/bijlee.run/) · **Lift with us:** [racked.site](https://www.racked.site) · **Talk cricket:** [innings.site](https://innings.site)<br>
+**Get a jersey:** [jerseydrip.shop](https://jerseydrip.shop) · **Never lose a bill:** [ezzbill.com](https://ezzbill.com)
+
+**Partner, invest, or build something together:** [omkarpatilswork@gmail.com](mailto:omkarpatilswork@gmail.com)
 
 *"Play long-term games with long-term people."* (Naval Ravikant)
 
-<img src="https://komarev.com/ghpvc/?username=omkarpatilswork&style=flat-square&color=f5b942&label=Profile+views" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=omkarpatilswork&style=flat-square&color=14140F&label=Profile+views" alt="Profile views">
 
 </div>
